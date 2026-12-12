@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shakira Syombua | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #101010;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            background: #080808;
+            padding: 22px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #d4af37;
+        }
+
+        nav a {
+            color: #d4af37;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        /* WELCOME SECTION */
+
+        header {
+            padding: 90px 20px;
+        }
+
+        h1 {
+            color: #d4af37;
+            font-size: 42px;
+            margin-bottom: 25px;
+        }
+
+        header p {
+            margin: 15px;
+            font-size: 18px;
+        }
+
+        /* BUTTONS */
+
+        button {
+            background: #d4af37;
+            color: black;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: white;
+            transform: scale(1.05);
+        }
+
+        /* SECTIONS */
+
+        section {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 40px 25px;
+            border: 1px solid #d4af37;
+            border-radius: 12px;
+            background: #191919;
+            transition: 0.3s;
+        }
+
+        section:hover {
+            border-color: white;
+        }
+
+        h2 {
+            color: #d4af37;
+            margin-bottom: 20px;
+        }
+
+        section p {
+            line-height: 1.8;
+            color: #dddddd;
+        }
+
+        /* SKILLS */
+
+        .skill {
+            display: inline-block;
+            padding: 12px 20px;
+            margin: 8px;
+            border: 1px solid #d4af37;
+            border-radius: 20px;
+            color: #d4af37;
+        }
+
+        /* PROJECTS */
+
+        .project {
+            margin: 20px;
+            padding: 20px;
+            border: 1px solid #444;
+            border-radius: 8px;
+        }
+
+        /* CONTACT FORM */
+
+        input, textarea {
+            width: 90%;
+            max-width: 450px;
+            padding: 14px;
+            margin: 10px;
+            border: 1px solid #d4af37;
+            border-radius: 5px;
+            background: #252525;
+            color: white;
+            font-size: 15px;
+        }
+
+        textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        input:focus, textarea:focus {
+            outline: 2px solid #d4af37;
+        }
+
+        /* FOOTER */
+
+        footer {
+            padding: 30px;
+            margin-top: 40px;
+            background: #080808;
+            color: #d4af37;
+            border-top: 1px solid #d4af37;
+        }
+
+        /* MOBILE DESIGN */
+
+        @media (max-width: 600px) {
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            h1 {
+                font-size: 30px;
+            }
+
+            section {
+                margin: 15px;
+                padding: 25px 15px;
+            }
+
+            header {
+                padding: 60px 15px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- HOME -->
+
+    <header id="home">
+
+        <h1>Welcome to My Portfolio</h1>
+
+        <p>Hello! I am Shakira Syombua.</p>
+
+        <p>An aspiring web developer passionate about technology and creativity.</p>
+
+        <br>
+
+        <a href="#projects">
+            <button>Explore My Work</button>
+        </a>
+
+    </header>
+
+    <!-- ABOUT ME -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am Shakira Syombua, an aspiring web developer
+            passionate about technology, creativity and
+            continuous learning.
+
+            I enjoy developing new skills and creating
+            beautiful digital experiences.
+        </p>
+
+    </section>
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Web Design</div>
+        <div class="skill">Computer Skills</div>
+
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+
+        <h2>My Projects</h2>
+
+        <div class="project">
+
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+                My first personal website built using
+                HTML and CSS with a black and gold design.
+            </p>
+
+        </div>
+
+        <div class="project">
+
+            <h3>Future Projects</h3>
+
+            <p>
+                More creative and exciting projects
+                coming soon.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <h2>Contact Shakira Syombua</h2>
+
+        <p>Email: shakirasyombua@gmail.com</p>
+
+        <br>
+
+   <form action="https://formsubmit.co/shakirasyombua@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="New Portfolio Message">
+<input type="hidden" name="_captcha" value="true">
+            <input
+                type="text"
+                name="Name"
+                placeholder="Your Name"
+                required>
+
+            <br>
+
+            <input
+                type="email"
+                name="Email"
+                placeholder="Your Email"
+                required>
+
+            <br>
+
+            <textarea
+                name="Message"
+                placeholder="Write your message here..."
+                required></textarea>
+
+            <br>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Shakira Syombua.
+            All Rights Reserved.
+        </p>
+
+        <p>Designed with creativity and passion.</p>
+
+    </footer>
+
+</body>
+</html>
